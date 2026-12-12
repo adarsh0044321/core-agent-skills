@@ -1,0 +1,67 @@
+{
+  "version": "1.0.0",
+  "bundles": {
+    "core": {
+      "description": "Essential behavior-changing skills for any language or agent.",
+      "skills": [
+        "grill-me",
+        "concise-planning",
+        "systematic-debugging",
+        "test-driven-development",
+        "verification-before-completion",
+        "handoff",
+        "github",
+        "skill-creator"
+      ]
+    },
+    "fullstack-web": {
+      "description": "Core workflow plus modern React, Next.js, Tailwind, TypeScript, and UI craft.",
+      "skills": [
+        "grill-me",
+        "concise-planning",
+        "systematic-debugging",
+        "verification-before-completion",
+        "handoff",
+        "frontend-design",
+        "ui-ux-pro-max",
+        "react-best-practices",
+        "nextjs-best-practices",
+        "tailwind-patterns",
+        "typescript-pro",
+        "webapp-testing"
+      ]
+    },
+    "python-backend": {
+      "description": "Core workflow plus modern Python 3.12+, databases, and Docker.",
+      "skills": [
+        "grill-me",
+        "concise-planning",
+        "systematic-debugging",
+        "test-driven-development",
+        "verification-before-completion",
+        "python-pro",
+        "database",
+        "docker-expert"
+      ]
+    },
+    "windows-dev": {
+      "description": "Core workflow plus Windows PowerShell and shell reliability guardrails.",
+      "skills": [
+        "concise-planning",
+        "systematic-debugging",
+        "verification-before-completion",
+        "powershell-windows",
+        "windows-shell-reliability",
+        "github"
+      ]
+    },
+    "research": {
+      "description": "Autonomous deep research, web search triangulation, and visual explanations.",
+      "skills": [
+        "deep-research",
+        "search-specialist",
+        "generative_ui"
+      ]
+    }
+  }
+}
