@@ -13,5 +13,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Validate skills, bundles, and CATALOG.md
+      - name: Validate skills, bundles, CATALOG.md, and README counts
         run: node scripts/validate-skills.mjs
+      - name: Smoke-test bundled Python scripts
+        run: python3 skills/ui-ux-pro-max/scripts/search.py "saas dashboard" --max-results 2

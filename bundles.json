@@ -65,6 +65,16 @@
         "search-specialist",
         "generative_ui"
       ]
+    },
+    "power-tools": {
+      "description": "Specialized workflows for PR reviews, Playwright automation, advanced git, MCP servers, and subagent orchestration.",
+      "skills": [
+        "address-github-comments",
+        "browser-automation",
+        "git-advanced-workflows",
+        "mcp-builder",
+        "subagent-driven-development"
+      ]
     }
   }
 }
