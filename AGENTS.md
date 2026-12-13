@@ -1,6 +1,6 @@
 # AGENTS.md — Universal Cross-Agent Instructions
 
-This repository contains **28 curated, zero-bloat Agent Skills** compatible with Google Antigravity, Claude Code, OpenAI Codex CLI, Cursor, Windsurf, and any tool supporting the open `SKILL.md` standard.
+This repository contains **31 curated, zero-bloat Agent Skills** compatible with Google Antigravity, Claude Code, OpenAI Codex CLI, Cursor, Windsurf, and any tool supporting the open `SKILL.md` standard.
 
 ## Core Operating Principles (Apply Across All Agents)
 1. **Clarify before building:** If requirements are ambiguous, use `skills/grill-me/SKILL.md` to ask targeted questions before writing code.

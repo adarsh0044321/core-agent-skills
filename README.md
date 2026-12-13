@@ -4,7 +4,7 @@
 [![skills.sh](https://skills.sh/b/adarsh0044321/core-agent-skills)](https://skills.sh/adarsh0044321/core-agent-skills)
 
 > **Stop drowning your AI agent in 1,400+ redundant markdown files.**  
-> **28 battle-tested, non-overlapping skills** built on the open `SKILL.md` standard — ready for **Google Antigravity, Claude Code, OpenAI Codex CLI, Cursor, Windsurf, and ChatGPT / vibe-coding tools**.
+> **31 battle-tested, non-overlapping skills** built on the open `SKILL.md` standard — ready for **Google Antigravity, Claude Code, OpenAI Codex CLI, Cursor, Windsurf, and ChatGPT / vibe-coding tools**.
 
 ---
 
@@ -12,14 +12,16 @@
 
 Most skill vaults dump hundreds of overlapping prompts (`planning-1`, `planning-2`, `ui-1`, `ui-2`, `ui-3`) that bloat context and confuse skill triggering.
 
-This repository keeps **only the ~28 high-signal skills** that prompt engineers and vibe coders actually rely on to prevent bad code:
+This repository keeps **only the ~31 high-signal skills** that prompt engineers and vibe coders actually rely on to prevent bad code:
 - **`grill-me`** — forces the agent to interview you on edge cases *before* writing code.
+- **`careful`** — pauses before destructive commands (`rm -rf`, `DROP TABLE`, `--force`, hard reset).
+- **`review` & `ship`** — pre-landing diff audit + secret/test/build shipping checklist.
 - **`verification-before-completion`** — blocks "tests pass / done" claims without running real checks.
 - **`systematic-debugging`** — stops trial-and-error guessing; enforces root-cause isolation.
 - **`handoff`** — packs long session state into a clean, low-token resume prompt.
 - **Anti-AI-slop UI + Stack guardrails** — `frontend-design`, `ui-ux-pro-max`, `react-best-practices`, `nextjs-best-practices`, `typescript-pro`, `python-pro`, `powershell-windows`.
 
-See [CATALOG.md](./CATALOG.md) for the full list of all 28 skills and cross-agent paths.
+See [CATALOG.md](./CATALOG.md) for the full list of all 31 skills and cross-agent paths.
 
 ### Before vs. After
 

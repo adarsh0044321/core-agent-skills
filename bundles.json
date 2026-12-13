@@ -5,10 +5,13 @@
       "description": "Essential behavior-changing skills for any language or agent.",
       "skills": [
         "grill-me",
+        "careful",
         "concise-planning",
         "systematic-debugging",
         "test-driven-development",
+        "review",
         "verification-before-completion",
+        "ship",
         "handoff",
         "github",
         "skill-creator"

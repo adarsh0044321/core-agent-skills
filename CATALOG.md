@@ -31,14 +31,15 @@ Every skill in this catalog uses a single portable structure:
 
 ---
 
-## Curated Skills (28 High-Signal Skills)
+## Curated Skills (31 High-Signal Skills)
 
-### 1. Core Agent Workflow & Reliability (8)
+### 1. Core Agent Workflow & Reliability (9)
 *These have the biggest impact on agent accuracy, regardless of language or framework.*
 
 | Skill | What It Fixes / Enforces | Best Trigger |
 | :--- | :--- | :--- |
 | `grill-me` | Interviews you with sharp questions to uncover edge cases *before* writing any code. | New features, ambiguous prompts |
+| `careful` | Pauses and asks confirmation before destructive commands (`rm -rf`, `DROP TABLE`, `--force`, hard reset). | Terminal mutations, prod ops |
 | `systematic-debugging` | Stops agents from guessing fixes; forces root-cause reproduction first. | Bug reports, failing tests, stack traces |
 | `verification-before-completion` | Blocks agents from claiming "done" or "tests pass" without running checks after the final edit. | Before any completion claim |
 | `concise-planning` | Generates a tight, atomic checklist before writing code on multi-step tasks. | New features, refactors |
@@ -84,10 +85,12 @@ Every skill in this catalog uses a single portable structure:
 
 ---
 
-### 5. Git, GitHub & Shell Reliability (5)
+### 5. Git, GitHub & Shell Reliability (7)
 
 | Skill | What It Fixes / Enforces | Best Trigger |
 | :--- | :--- | :--- |
+| `review` | Staff-engineer pre-landing diff audit for bugs, security gaps, and missing edge-case tests. | Before committing or opening a PR |
+| `ship` | Pre-merge checklist: diff/secret scan, post-edit test verification, and evidence-backed PR summary. | Merging or shipping a branch |
 | `github` | `gh` CLI workflows for PRs, issues, Actions logs, and API queries. | GitHub operations |
 | `address-github-comments` | Pulls PR review comments via `gh`, fixes them cleanly, and resolves threads. | PR review cycles |
 | `git-advanced-workflows` | Safe rebasing, bisect, cherry-pick, and history recovery. | Complex git operations |
