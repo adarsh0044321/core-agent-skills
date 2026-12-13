@@ -59,11 +59,12 @@
       ]
     },
     "research": {
-      "description": "Autonomous deep research, web search triangulation, and visual explanations.",
+      "description": "Autonomous deep research, web search triangulation, visual explanations, and human-sounding writing.",
       "skills": [
         "deep-research",
         "search-specialist",
-        "generative_ui"
+        "generative_ui",
+        "human-writer"
       ]
     },
     "power-tools": {

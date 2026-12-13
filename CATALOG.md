@@ -31,7 +31,7 @@ Every skill in this catalog uses a single portable structure:
 
 ---
 
-## Curated Skills (31 High-Signal Skills)
+## Curated Skills (32 High-Signal Skills)
 
 ### 1. Core Agent Workflow & Reliability (9)
 *These have the biggest impact on agent accuracy, regardless of language or framework.*
@@ -99,13 +99,14 @@ Every skill in this catalog uses a single portable structure:
 
 ---
 
-### 6. Research & Documentation (3)
+### 6. Research & Documentation (4)
 
 | Skill | What It Fixes / Enforces | Best Trigger |
 | :--- | :--- | :--- |
 | `deep-research` | Runs autonomous multi-step research & cited reports (requires `GEMINI_API_KEY` for `scripts/research.py`). | Market analysis, deep technical comparisons |
 | `search-specialist` | Structured web search queries, source triangulation, and fact-checking. | Fast web research & docs lookup |
 | `generative_ui` | Interactive HTML/diagram visualizations for explanations and data. | Architecture diagrams, visual walkthroughs |
+| `human-writer` | Cuts AI clichés, hype, and robotic phrasing from posts, docs, GitHub replies, and chat. | Drafting posts, READMEs, replies |
 
 ---
 
