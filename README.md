@@ -21,6 +21,14 @@ This repository keeps **only the ~28 high-signal skills** that prompt engineers 
 
 See [CATALOG.md](./CATALOG.md) for the full list of all 28 skills and cross-agent paths.
 
+### Before vs. After
+
+| Without Core Skills | With `core-agent-skills` |
+| :--- | :--- |
+| Agent guesses ambiguous requirements and writes 400 lines of the wrong feature | **`grill-me`** asks 6–10 sharp questions *first* so the first build hits the target |
+| Agent says *"All tests should pass now!"* without running anything | **`verification-before-completion`** forces real test/build output before claiming done |
+| Long chat degrades into loops and forgotten constraints | **`handoff`** packs verified state into a <400-word prompt for a clean restart |
+
 ---
 
 ## Quick Install
