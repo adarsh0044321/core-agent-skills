@@ -5,6 +5,7 @@
       "description": "Essential behavior-changing skills for any language or agent.",
       "skills": [
         "grill-me",
+        "evidence-first-reasoning",
         "careful",
         "concise-planning",
         "systematic-debugging",

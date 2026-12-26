@@ -31,14 +31,15 @@ Every skill in this catalog uses a single portable structure:
 
 ---
 
-## Curated Skills (32 High-Signal Skills)
+## Curated Skills (33 High-Signal Skills)
 
-### 1. Core Agent Workflow & Reliability (9)
+### 1. Core Agent Workflow & Reliability (10)
 *These have the biggest impact on agent accuracy, regardless of language or framework.*
 
 | Skill | What It Fixes / Enforces | Best Trigger |
 | :--- | :--- | :--- |
 | `grill-me` | Interviews you with sharp questions to uncover edge cases *before* writing any code. | New features, ambiguous prompts |
+| `evidence-first-reasoning` | Prevents unsupported claims, sycophantic flip-flopping, skipped research, and fake testing labels. | Factual answers, evaluations, research |
 | `careful` | Pauses and asks confirmation before destructive commands (`rm -rf`, `DROP TABLE`, `--force`, hard reset). | Terminal mutations, prod ops |
 | `systematic-debugging` | Stops agents from guessing fixes; forces root-cause reproduction first. | Bug reports, failing tests, stack traces |
 | `verification-before-completion` | Blocks agents from claiming "done" or "tests pass" without running checks after the final edit. | Before any completion claim |
